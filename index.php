@@ -1,8 +1,8 @@
 <?php
 // Buku tamu (aplikasi acuan P5 sampai Tugas Besar): PHP + PDO + PostgreSQL.
 // Konfigurasi dari environment variable DATABASE_URL (P5 slide 24).
-const PEMILIK = "<NIM>-<Nama>"; // ganti dengan NIM dan nama sendiri
-const VERSI = "1.0"; // dinaikkan saat rolling update (P8)
+const PEMILIK = "24161562052-Mohammad Aslam Naufal"; // ganti dengan NIM dan nama sendiri
+const VERSI = "1.1"; // dinaikkan saat rolling update (P8)
 
 // DATABASE_URL = postgresql://user:pass@host:5432/db?sslmode=require
 function db(int $timeout = 5): PDO {
